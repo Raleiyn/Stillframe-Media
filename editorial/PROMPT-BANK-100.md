@@ -1,771 +1,754 @@
-# Stillframe Studio — 100-concept promotional prompt bank
-Prepared December 5, 2026. Editorial concept review, not publication approval.
+# Stillframe Studio: revised original 100 concepts
 
-## Cirrus: operating instructions
-- This bank supersedes generic brainstorming for the next batches. Start with the priority shortlist. On each 30-minute run, select an unused concept across the seven products, verify claims in the relevant repository, create an image or small carousel, inspect it, and revise failures. Do not generate all 100 at once. Rotate products and keep rejected reasons.
-- Reality gets 40 concepts; each of the six other products gets 10. A Dog's Life is excluded. Reality is an everything simulator: people, animals, objects, concepts, rules, systems, and pure observation. Do not equate it with medieval roleplay or witness mysteries. All illustrative scenarios are conceptual unless actual support is independently verified. Never advertise a planned role, law, event, or mechanic as implemented.
-- These are pre-vetted storyboards, not guaranteed-performing ads. Scores are editorial estimates (clarity / interest / product relevance, each 1–5). LEAD = strong first-wave candidate, QUEUE = worthwhile secondary concept, HOLD = needs new evidence or better format, REJECT = do not generate. All scores must be revisited after actual art is rendered.
-- Default to no words. Optional on-image wording is listed only where it adds meaning. Do not place internal IDs, dates, batch labels, source codes, hashtags, or generic studio slogans on images. Necessary concept-art disclosure can live in the caption unless the visual would otherwise mislead. For actual UI use genuine captures; for typography add exact text with deterministic layout after generation when practical.
-- Visual gate: at mobile-feed size and full resolution, check the visual premise in roughly two seconds, without caption; then check whether caption adds product connection rather than explaining a confusing scene. Each frame must establish roles through clear costumes, objects, repeated identities, or framing. Avoid tiny reveal objects and hidden relationships requiring backstory. No ornamental filler, malformed anatomy/text/UI, invented capabilities or stock AI aesthetic. Make specific corrections and re-inspect. Abandon after three failed revisions; do not pass weak art.
-- Use aspect ratio 4:5 for Instagram feed unless composition calls for carousel; adapt for X and Bluesky without cropping essential information. No forced product logo or text if it harms the image. No repetitive universal template. Use original characters and assets; no unlicensed IP or fake client screenshots.
-- The owner approves exact asset and exact caption before any scheduling or public asset upload. Unapproved images remain private. This public bank contains only non-sensitive concept briefs. Keep public claims truthful, captions natural, and no paid services. The primary assistant handles Buffer scheduling. X is Reality only. Bluesky/Instagram cover all seven.
-- Track ID, source provenance, verification notes, proposed caption, platform, generation attempts, owner approval, and scheduling status separately from the artwork. A concept score is not proof of visual quality or commercial performance.
-- Before posting any offer or call to action verify the public destination and actual availability. For Handwired use actual portfolio assets and do not invent client results, names, or metrics. No posts are authorized by this file.
+Revision 2: every original ID reviewed against the owner-endorsed dry humor direction. This replaces the previous creative queue. Preserve historical candidate IDs and do not regenerate previously rejected or published work without a materially new concept. Old title is recorded for audit; a reused ID does not transfer any approval.
 
-## First-wave shortlist (28)
-- R02 — Reality: The monster's perspective
-- R03 — Reality: Ship AI
-- R04 — Reality: Time dilation
-- R06 — Reality: Dinosaurs survived
-- R07 — Reality: Alien first contact
-- R09 — Reality: Civilization after us
-- R11 — Reality: Be the asteroid
-- R14 — Reality: Gravity reversed
-- R17 — Reality: A city under glass
-- R19 — Reality: The detective's suspect
-- S01 — SMAU OS: The contact name
-- S03 — SMAU OS: Public versus private
-- S04 — SMAU OS: Wrong chat
-- P01 — Pagewright: The plot hole
-- P02 — Pagewright: Editing one sentence for an hour
-- P03 — Pagewright: Draft names
-- T01 — TomeFoolery: The digital bookshelf you want
-- T02 — TomeFoolery: Same book, four covers
-- T03 — TomeFoolery: One more chapter
-- L01 — LifeForm: You came back
-- L02 — LifeForm: Draw it, meet it
-- L03 — LifeForm: Your desktop roommate
-- D01 — Dig a Crystal!: Before and after extraction
-- D02 — Dig a Crystal!: Would you risk another strike?
-- D03 — Dig a Crystal!: Two finds
-- H01 — Handwired: Same business, better website
-- H02 — Handwired: Twelve sites, twelve identities
-- H03 — Handwired: A website that works on a phone
+Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE.md), [rejection guide](../WHAT-NOT-TO-GENERATE.md), and [second bank](PROMPT-BANK-101-200.md). Scores C/I/V/P (clarity, interest, voice, product relevance, 1–5); editorial estimates, not audience data. HOLD requires resolving the stated ambiguity before generation. LEAD and QUEUE are only concept-stage decisions. Prefer zero on-image words unless exact words are intrinsic to the premise. Captions below are optional candidate copy, never approved final text; attach concise verified product context separately. Fictional first-person captions are meme voices, not owner testimony. No unapproved public assets or posting.
 
-## Vetting summary
-- LEAD: 57
-- QUEUE: 32
-- HOLD: 10
-- REJECT: 1
+## Priority rotation
+- R12: A cat inherits the throne
+- R33: Alien immigration desk
+- P02: Nearly finished
+- D10: Priceless ordinary rock
+- T06: Nothing to read
+- L01: Another responsibility
+- R06: Dinosaurs in traffic
+- R07: First contact at home
+- R02: The monster's perspective
+- R17: City under glass
+- R14: Gravity at home
+- R38: Currency is absurd
+- S03: Public versus private
+- S04: Wrong chat
+- S08: Breakup logistics
+- P01: Continuity error
+- P03: Final drafts
+- P10: The cast multiplies
+- T02: Four bindings
+- T10: The unread inheritance
+- L03: Desktop roommate
+- L07: The disputed chair
+- D01: Extracted intact
+- D03: Two finds
+- H08: Contact information dungeon
+- H10: Popup ambush
+- H01: Before and after
+- H03: Phone-first
 
-The remaining LEAD concepts can follow the shortlist; QUEUE concepts are secondary. Do not generate HOLD/REJECT until their specific issue is resolved. 
+## Review totals
+- LEAD: 84
+- QUEUE: 14
+- HOLD: 2
 
-## Reality (40)
+## Reality
 
-### R01 — Wedding interrupted [LEAD · 5/5/5]
-**Visual prompt:** A bride in a white gown, holding her bouquet, catches her tuxedo-clad groom kissing a bridesmaid through an open door just before the ceremony. One composition with all three faces and roles clear; wedding guests visible beyond the bride. No tiny clue objects.
+### R01 — Bride at the door [LEAD · 5/5/4/5]
+**Previous concept:** Wedding interrupted (LEAD). **Visual prompt:** Bride holding bouquet catches groom kissing a bridesmaid in open doorway; all three faces and roles clear, no other plot.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Independent lives, knowledge, choices; avoid implying a scripted event.
+**Vetting / dependency:** Serious betrayal, one scene; retained and simplified.
 
-### R02 — The monster's perspective [LEAD · 5/5/5]
-**Visual prompt:** Show a colossal dragon shielding its hatchling beneath one wing as a tiny knight approaches with drawn sword. Low angle from the nest; no blood.
+### R02 — The monster's perspective [LEAD · 5/5/5/5]
+**Previous concept:** The monster's perspective (LEAD). **Visual prompt:** Dragon shields hatchling with wing as knight approaches; nest-level framing, no gore.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Nonhuman viewpoint; immediately legible reversal.
+**Vetting / dependency:** Retain powerful reversal without caption.
 
-### R03 — Ship AI [LEAD · 5/5/5]
-**Visual prompt:** Inside a spacecraft, three astronauts look toward a red-lit central AI lens; a single hand hovers above a large physical power switch. Use the AI lens as the viewpoint.
+### R03 — The redundancy meeting [LEAD · 5/5/4/5]
+**Previous concept:** Ship AI (LEAD). **Visual prompt:** Crew in a normal conference room conducts a formal vote while the ship AI's camera watches; one astronaut holds a clearly readable OFF switch cover.
 
-**Optional on-image words:** They voted to turn you off.
+**Caption option:** They voted to turn you off.
 
-**Editorial rationale / caveat:** Nonhuman identity and agency; hypothetical.
+**Vetting / dependency:** Nonhuman agency; avoid fake UI.
 
-### R04 — Time dilation [LEAD · 5/5/5]
-**Visual prompt:** Diptych: young astronaut embraces a small daughter before departure; identical young astronaut embraces the now-elderly daughter at a spaceport. Repeat a distinctive family locket.
+### R04 — Time dilation [LEAD · 5/5/4/5]
+**Previous concept:** Time dilation (LEAD). **Visual prompt:** Matched portraits of young astronaut embracing little daughter then same astronaut embracing elderly daughter; repeat locket. Minimal labels 5 years / 60 years only if needed.
 
-**Optional on-image words:** For you, five years.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** World-specific time rules and relationships.
+**Vetting / dependency:** Serious consequence; reject if family relationship unclear.
 
-### R05 — Cat in Tokyo [LEAD · 5/5/4]
-**Visual prompt:** First-person view at pavement height of a stray cat's paws, neon street reflections and a hand offering a small bowl of food. No human-centered camera.
+### R05 — Cat's itinerary [QUEUE · 4/5/4/4]
+**Previous concept:** Cat in Tokyo (LEAD). **Visual prompt:** Low-angle view of stray cat walking past commuters; a restaurant worker holds door open and places a bowl down; documentary style.
 
-**Optional on-image words:** Be the cat.
+**Caption option:** Employment was never necessary.
 
-**Editorial rationale / caveat:** Ordinary nonhuman life; fantasy fulfillment.
+**Vetting / dependency:** Nonhuman everyday life, understated.
 
-### R06 — Dinosaurs survived [LEAD · 5/5/5]
-**Visual prompt:** A busy modern urban crosswalk with a dinosaur calmly waiting alongside commuters; street-level documentary realism, no fantasy costume.
+### R06 — Dinosaurs in traffic [LEAD · 5/5/5/5]
+**Previous concept:** Dinosaurs survived (LEAD). **Visual prompt:** A bus waits at a crossing while an enormous dinosaur ambles across; commuter checks watch, nobody panics.
 
-**Optional on-image words:** What if they survived?
+**Caption option:** Traffic again.
 
-**Editorial rationale / caveat:** Alternate history and world creation.
+**Vetting / dependency:** Alternate history through mundane reaction.
 
-### R07 — Alien first contact [LEAD · 5/5/5]
-**Visual prompt:** Alien family watches through a window as a human astronaut steps onto their lawn; alien child hides behind parent, ordinary domestic surroundings.
+### R07 — First contact at home [LEAD · 5/5/5/5]
+**Previous concept:** Alien first contact (LEAD). **Visual prompt:** Alien family watches human astronaut through window; all domestic objects shaped for alien anatomy, no Earth toys, no familiar animals.
 
-**Optional on-image words:** Humans are the aliens.
+**Caption option:** Humans are the aliens.
 
-**Editorial rationale / caveat:** Viewpoint reversal and nonhuman society.
+**Vetting / dependency:** Perspective reversal; cultural consistency required.
 
-### R08 — The secret celebrity [LEAD · 5/5/4]
-**Visual prompt:** Split-screen: an adored pop star waving at thousands; the same person alone backstage removing a wig, glamorous public persona gone. Same costume.
+### R08 — Celebrity's real evening [LEAD · 5/5/5/4]
+**Previous concept:** The secret celebrity (LEAD). **Visual prompt:** Red carpet star in elaborate gown; next frame same gown at home, star doing dishes with rubber gloves.
 
-**Optional on-image words:** None.
+**Caption option:** The afterparty.
 
-**Editorial rationale / caveat:** Public/private life, identity and observation.
+**Vetting / dependency:** Public/private contrast without melodrama.
 
-### R09 — Civilization after us [LEAD · 5/5/5]
-**Visual prompt:** Match-cut triptych of the same recognizable downtown intersection occupied by humans, then empty, then reclaimed by trees and animals. Identical camera.
+### R09 — After humanity [LEAD · 5/5/4/5]
+**Previous concept:** Civilization after us (LEAD). **Visual prompt:** Same downtown intersection occupied, abandoned, then overgrown; no human survivors or fake dates.
 
-**Optional on-image words:** 100 years without us.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Persistent world and ecological change.
+**Vetting / dependency:** Silent ecological spectacle; not an assertion of exact times.
 
-### R10 — Villain romance [LEAD · 5/5/4]
-**Visual prompt:** A masked, ominous villain holds a bridal bouquet while the bride adjusts their crooked tie; surrounded by uneasy wedding guests. Elegant, playful not a horror poster.
+### R10 — Villain at the altar [LEAD · 5/5/5/4]
+**Previous concept:** Villain romance (LEAD). **Visual prompt:** Terrifying armored original villain stands rigidly while their spouse fusses with a crooked boutonniere; guests look uneasy.
 
-**Optional on-image words:** Marry the villain.
+**Caption option:** Apparently he's married.
 
-**Editorial rationale / caveat:** Open-ended roles and relationship fantasy; avoid known IP.
+**Vetting / dependency:** Domestic absurdity against ominous character.
 
-### R11 — Be the asteroid [LEAD · 5/5/5]
-**Visual prompt:** Single cinematic image: incoming asteroid above a luminous prehistoric Earth; foreground framing follows the asteroid itself. No invented UI.
+### R11 — Asteroid's view [LEAD · 5/5/4/5]
+**Previous concept:** Be the asteroid (LEAD). **Visual prompt:** Rocky foreground edge, prehistoric Earth visible ahead from approaching object viewpoint; no explosion or fake interface.
 
-**Optional on-image words:** Be the asteroid.
+**Caption option:** Be the asteroid.
 
-**Editorial rationale / caveat:** Nonhuman object viewpoint, physical world laws as concept.
+**Vetting / dependency:** Unconventional role, not a claim of working mode.
 
-### R12 — The dog chose you [LEAD · 5/5/5]
-**Visual prompt:** Two-panel image: person browsing a row of shelter dogs; second panel at dog eye level with same person kneeling and offering a hand. Focus on reciprocal choice.
+### R12 — A cat inherits the throne [LEAD · 5/5/5/5]
+**Previous concept:** The dog chose you (LEAD). **Visual prompt:** Normal housecat sits on throne while court solemnly presents documents; no crown on cat, no caricature.
 
-**Optional on-image words:** Who adopts whom?
+**Caption option:** The succession laws were poorly worded.
 
-**Editorial rationale / caveat:** Multiple viewpoints; Reality only, not excluded game.
+**Vetting / dependency:** Explicit owner-endorsed calibration.
 
-### R13 — The impossible inheritance [LEAD · 5/5/4]
-**Visual prompt:** A teen in a school uniform opens a vault door to a room filled with treasure and a crown; an elderly attendant holds out the crown.
+### R13 — Empire at breakfast [QUEUE · 4/5/4/4]
+**Previous concept:** The impossible inheritance (LEAD). **Visual prompt:** A school-age heir in uniform sits at breakfast surrounded by suited officials awaiting signature; enormous palace behind.
 
-**Optional on-image words:** You inherit an empire.
+**Caption option:** School starts in twenty minutes.
 
-**Editorial rationale / caveat:** Unusual life premise and agency; no historical setting required.
+**Vetting / dependency:** Institutions and ordinary obligations; no hidden inheritance clue.
 
-### R14 — Gravity reversed [LEAD · 5/5/5]
-**Visual prompt:** Ordinary kitchen: family clings to table bolted to the floor as cereal, plates and chairs float toward ceiling. Readable wide shot, playful.
+### R14 — Gravity at home [LEAD · 5/5/5/5]
+**Previous concept:** Gravity reversed (LEAD). **Visual prompt:** Normal family eating at a ceiling-mounted kitchen table; chairs and bowls secured to ceiling, household adapted coherently.
 
-**Optional on-image words:** What if gravity reversed?
+**Caption option:** They've had time to adjust.
 
-**Editorial rationale / caveat:** Custom physical rules, speculative world design.
+**Vetting / dependency:** Custom physics with logical consequences.
 
-### R15 — Observer across generations [LEAD · 5/5/5]
-**Visual prompt:** Three matched frames of same family home: newlyweds, young family, elderly couple with grandchildren; a growing tree outside provides continuity.
+### R15 — House through time [LEAD · 4/5/4/5]
+**Previous concept:** Observer across generations (LEAD). **Visual prompt:** Exact same house exterior under three radically different generations of occupants; tree grows and façade changes naturally.
 
-**Optional on-image words:** Watch a lifetime.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Time, family, persistence; no player role required.
+**Vetting / dependency:** Quiet observation; strong visual time anchor.
 
-### R16 — The rival's wedding [LEAD · 5/5/4]
-**Visual prompt:** Two women in elegant clothing: one smiling at her wedding, one watching from the back holding an old photo of them together as lovers. Use two panels with the photo clearly recognizable.
+### R16 — Wedding guest [LEAD · 5/5/5/4]
+**Previous concept:** The rival's wedding (LEAD). **Visual prompt:** A guest catches bouquet while the bride and groom have an obvious public argument; guest quietly sets bouquet down.
 
-**Optional on-image words:** None.
+**Caption option:** On second thought.
 
-**Editorial rationale / caveat:** Independent relationships, lost love, hidden history; avoid excessive text.
+**Vetting / dependency:** Single readable social consequence; replaces obscure old photograph.
 
-### R17 — A city under glass [LEAD · 5/5/5]
-**Visual prompt:** A tiny thriving civilization on the bottom of a glass terrarium with a giant human eye peering in from outside. Strong scale contrast; no clutter.
+### R17 — City under glass [LEAD · 5/5/5/5]
+**Previous concept:** A city under glass (LEAD). **Visual prompt:** Entire miniature civilization inside terrarium; giant observer's eye outside, no tiny labels.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Scale, observation, world creation.
+**Vetting / dependency:** Observation and scale, no obligatory player.
 
-### R18 — Two sides of the same war [LEAD · 5/5/4]
-**Visual prompt:** Two uniformed soldiers from opposing sides both hold halves of the same family photo in parallel panels; show them as siblings, not combat action.
+### R18 — Enemy brothers [HOLD · 4/4/4/5]
+**Previous concept:** Two sides of the same war (LEAD). **Visual prompt:** Two opposing uniformed adult soldiers face one another, each recognizes same family portrait; use minimal label Brothers only if needed.
 
-**Optional on-image words:** Brothers. Opposite sides.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Independent roles, relationships and institutions.
+**Vetting / dependency:** Hold if relationship cannot be read; serious stakes.
 
-### R19 — The detective's suspect [LEAD · 5/5/4]
-**Visual prompt:** A detective sees her spouse's face on a clearly organized suspect board; wedding ring and photo make relationship clear. One scene, no illegible police text.
+### R19 — Detective's spouse [LEAD · 5/5/4/5]
+**Previous concept:** The detective's suspect (LEAD). **Visual prompt:** Detective compares wedding portrait in one hand with matching suspect portrait on board, very close shot; no other evidence.
 
-**Optional on-image words:** Your husband is the suspect.
+**Caption option:** Your husband is the suspect.
 
-**Editorial rationale / caveat:** Knowledge, obligations and agency.
+**Vetting / dependency:** Clear role and evidence; no extra lore.
 
-### R20 — Sunken world [LEAD · 5/5/5]
-**Visual prompt:** The same modern city street shown above sea level, then transformed into a thriving underwater settlement with divers and fish. Match composition.
+### R20 — Underwater suburb [LEAD · 5/5/5/5]
+**Previous concept:** Sunken world (LEAD). **Visual prompt:** Ordinary neighborhood adapted for underwater residents: aquatic species entering houses through submerged doors; no air-breathing people without equipment.
 
-**Optional on-image words:** None.
+**Caption option:** Property values recovered.
 
-**Editorial rationale / caveat:** Alternate environments, civilization adaptation.
+**Vetting / dependency:** World-specific ecology and institutions.
 
-### R21 — No aging [LEAD · 5/4/5]
-**Visual prompt:** A family portrait across three generations, with the same unaging grandmother standing among increasingly elderly descendants. Distinctive recurring hair and coat.
+### R21 — No aging [LEAD · 5/5/4/5]
+**Previous concept:** No aging (LEAD). **Visual prompt:** Same young-looking parent at adult child's birthday, child visibly elderly; both smiling, birthday candles visibly numerous.
 
-**Optional on-image words:** What if we stopped aging?
+**Caption option:** Happy 90th, son.
 
-**Editorial rationale / caveat:** Altered laws, long-term social consequences.
+**Vetting / dependency:** Rule change with brief essential dialogue.
 
-### R22 — The first child on Mars [LEAD · 5/4/5]
-**Visual prompt:** Parent holds newborn beside a nursery window showing red Martian terrain and habitat domes. A small Earth globe hangs above crib.
+### R22 — Mars nursery [LEAD · 4/5/4/5]
+**Previous concept:** The first child on Mars (LEAD). **Visual prompt:** Parent holds infant near nursery window showing Martian terrain; baby equipment adapted to habitat.
 
-**Optional on-image words:** Born on Mars.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** World creation and family life.
+**Vetting / dependency:** Serious sense of place; no stock sci-fi glow.
 
-### R23 — The world without you [LEAD · 5/4/5]
-**Visual prompt:** Split-screen: player closes a laptop; a fictional city progresses from sunrise to night and a family moves house. Use visibly illustrated city, not app screenshot.
+### R23 — World while absent [LEAD · 5/5/4/5]
+**Previous concept:** The world without you (LEAD). **Visual prompt:** Closed laptop foreground, miniature illustrated city behind it visibly going about life, not literal software display.
 
-**Optional on-image words:** Life goes on.
+**Caption option:** Nobody waited.
 
-**Editorial rationale / caveat:** Independent simulation and continuity.
+**Vetting / dependency:** Independent world continuity.
 
-### R24 — The last dragon [LEAD · 5/4/5]
-**Visual prompt:** Single vast panoramic scene of a dragon looking down on a modern city with skyscrapers and airplanes, dragon visibly out of place.
+### R24 — Last dragon [LEAD · 5/5/5/5]
+**Previous concept:** The last dragon (LEAD). **Visual prompt:** Dragon perched among high-rise rooftop water tanks, dwarfed by modern skyline; workers treat it as routine.
 
-**Optional on-image words:** The last of your kind.
+**Caption option:** The zoning board is aware.
 
-**Editorial rationale / caveat:** Nonhuman identity and changing eras.
+**Vetting / dependency:** World change and bureaucracy.
 
-### R25 — Be the storm [QUEUE · 5/4/4]
-**Visual prompt:** Satellite-like view of a hurricane moving over an empty ocean, then a fishing village preparing; no disaster casualties.
+### R25 — Storm as viewpoint [QUEUE · 4/4/4/4]
+**Previous concept:** Be the storm (QUEUE). **Visual prompt:** Satellite-style image follows a spiral storm over ocean, coastal town prepares in a second frame.
 
-**Optional on-image words:** Be the storm.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Abstract/natural phenomenon as concept; verify viewpoint semantics before claiming playability.
+**Vetting / dependency:** Conceptual natural force; no implied disaster mechanics.
 
-### R26 — The town that grew [QUEUE · 5/4/5]
-**Visual prompt:** Three identical aerial camera frames of an isolated settlement becoming a metropolis over centuries; no text except optional years.
+### R26 — Town becomes city [LEAD · 4/5/4/5]
+**Previous concept:** The town that grew (QUEUE). **Visual prompt:** Same aerial site from small settlement to dense city; clear road and river anchor, no unnecessary years.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Emergence, time and institutions; less emotional but visually legible.
+**Vetting / dependency:** Emergence; visually satisfying growth.
 
-### R27 — One decision, two futures [QUEUE · 5/4/5]
-**Visual prompt:** Two panels of same young adult at a fork: later one is a famous musician onstage, the other a parent at a kitchen table. Both portrayed positively.
+### R27 — Two lives [QUEUE · 4/4/4/5]
+**Previous concept:** One decision, two futures (QUEUE). **Visual prompt:** Same adult in two contrasting scenes, concert stage and family dinner; retain same face and distinctive accessory.
 
-**Optional on-image words:** One choice. Two lives.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Branching continuity as concept; do not suggest fixed scripted branches.
+**Vetting / dependency:** Serious possible lives, not fixed scripted branches.
 
-### R28 — The ghost observer [QUEUE · 5/4/4]
-**Visual prompt:** An empty chair at family dinner is occupied by a translucent, quietly observing ancestor visible only to audience. Warm rather than horror.
+### R28 — Ghost at dinner [LEAD · 5/5/5/4]
+**Previous concept:** The ghost observer (QUEUE). **Visual prompt:** Translucent ancestor watches family dinner from unoccupied chair, guests oblivious; no horror clichés.
 
-**Optional on-image words:** Just watch.
+**Caption option:** They still overcook it.
 
-**Editorial rationale / caveat:** Observer mode, imagined ghost role; verify any specific playable rules.
+**Vetting / dependency:** Observer perspective and understated specificity.
 
-### R29 — Be the house [QUEUE · 5/4/4]
-**Visual prompt:** Three views from the same front window as different families move in and out over decades. Unchanging frame, growing tree.
+### R29 — House viewpoint [QUEUE · 4/5/4/4]
+**Previous concept:** Be the house (QUEUE). **Visual prompt:** Same doorway across three eras, radically different families and use of the room.
 
-**Optional on-image words:** A house remembers.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Object perspective and history; static visual needs carefully staged sequence.
+**Vetting / dependency:** Object continuity; clear fixed camera.
 
-### R30 — A rumor changes a life [QUEUE · 4/5/5]
-**Visual prompt:** Two clear phone notification panels: a private engagement announcement becomes a viral fake breakup headline; final panel of couple confronted by paparazzi.
+### R30 — Rumor becomes expensive [HOLD · 4/4/4/5]
+**Previous concept:** A rumor changes a life (QUEUE). **Visual prompt:** Two oversized fictional phone messages: 'CEO resigning?' then an empty office with movers boxing up the CEO's things while CEO stares at phone.
 
-**Optional on-image words:** One rumor.
+**Caption option:** He was on vacation.
 
-**Editorial rationale / caveat:** Information propagation; actual text needed, add post-production.
+**Vetting / dependency:** Information consequence; hold if text/cause unclear.
 
-### R31 — The stolen invention [QUEUE · 4/5/4]
-**Visual prompt:** Scientist watches a rival accept an award while clutching their own visibly matching prototype. Close-up, avoid generic laboratory filler.
+### R31 — Stolen invention [QUEUE · 4/5/4/4]
+**Previous concept:** The stolen invention (QUEUE). **Visual prompt:** Rival accepting trophy for peculiar machine while its inventor in audience holds identical working miniature, both visible.
 
-**Optional on-image words:** They took your work.
+**Caption option:** Glad it works.
 
-**Editorial rationale / caveat:** Institutions, knowledge, conflict.
+**Vetting / dependency:** Institutional conflict; caption not a substitute for prop.
 
-### R32 — You are the crown [QUEUE · 5/4/4]
-**Visual prompt:** Matched views of a crown passed from young ruler to older ruler to new ruler in very different eras; same recognizable artifact.
+### R32 — Crown survives [QUEUE · 4/5/4/4]
+**Previous concept:** You are the crown (QUEUE). **Visual prompt:** Same ornate crown in ancient portrait, modern museum, then on a future ceremonial figure; three different settings.
 
-**Optional on-image words:** Be the crown.
+**Caption option:** It outlived the government.
 
-**Editorial rationale / caveat:** Object continuity; avoid exclusively medieval imagery by contrasting eras.
+**Vetting / dependency:** Object history; avoids medieval fixation.
 
-### R33 — The wrong person rescued [HOLD · 3/5/5]
-**Visual prompt:** Two mountain rescuers reach identical-looking twins at different places in a snowstorm; one rescued twin points urgently toward the other visible nearby. Avoid geographic confusion.
+### R33 — Alien immigration desk [LEAD · 5/5/5/5]
+**Previous concept:** The wrong person rescued (HOLD). **Visual prompt:** Human astronaut stands at alien customs counter, presented with a comically high stack of forms; alien tools and furniture fit alien anatomy.
 
-**Optional on-image words:** None.
+**Caption option:** They have bureaucracy too.
 
-**Editorial rationale / caveat:** Knowledge and consequence; the identity mix-up risks requiring backstory and confusing staging. Hold until a single unmistakable image communicates the stakes.
+**Vetting / dependency:** Explicit owner-endorsed calibration; replaces confusing rescue.
 
-### R34 — A city built for robots [QUEUE · 5/4/4]
-**Visual prompt:** A bustling robot-only city where a tiny human tourist is the unusual visitor; friendly humorous composition, not generic neon.
+### R34 — Robot city [LEAD · 5/5/5/5]
+**Previous concept:** A city built for robots (QUEUE). **Visual prompt:** Robot pedestrians waiting at crossing; human tourist stands beneath a charging station shaped for robots, holding ordinary plug.
 
-**Optional on-image words:** You're the human.
+**Caption option:** The adapters were sold separately.
 
-**Editorial rationale / caveat:** World rules and role contrast.
+**Vetting / dependency:** World rules and specificity, no fake feature.
 
-### R35 — Be the idea [QUEUE · 4/4/5]
-**Visual prompt:** A single distinctive colorful emblem spreads from one person's notebook to posters, shirts, and a city-wide peaceful crowd. Same symbol in every frame.
+### R35 — The idea spreads [LEAD · 4/5/4/5]
+**Previous concept:** Be the idea (QUEUE). **Visual prompt:** Same absurdly distinctive three-legged chair appears in inventor's sketch, storefront and finally mass-produced in offices.
 
-**Optional on-image words:** Be an idea.
+**Caption option:** It caught on.
 
-**Editorial rationale / caveat:** Abstract social propagation; verify implementation or mark conceptual.
+**Vetting / dependency:** Cultural propagation, no politics or text-heavy explanation.
 
-### R36 — The family heirloom [QUEUE · 4/4/5]
-**Visual prompt:** Same distinctive pendant travels from a grandparent to child to future descendant in a three-panel progression.
+### R36 — Heirloom [QUEUE · 4/5/4/4]
+**Previous concept:** The family heirloom (QUEUE). **Visual prompt:** A distinctive battered tool passes through three hands over generations; settings change from workshop to high-tech lab.
 
-**Optional on-image words:** Follow the object.
+**Caption option:** Still works.
 
-**Editorial rationale / caveat:** Persistent objects and lineage; modest stakes.
+**Vetting / dependency:** Objects and history, quieter visual.
 
-### R37 — No one can lie [HOLD · 3/5/5]
-**Visual prompt:** Courtroom witness speaks honestly while judge and defendant react in shock. A single small caption must establish the changed law.
+### R37 — Truth in court [QUEUE · 4/4/4/5]
+**Previous concept:** No one can lie (HOLD). **Visual prompt:** Courtroom witness under oath; short exact bubble 'Yes, I stole it.' Defendant is the witness; lawyer holds head in hands.
 
-**Optional on-image words:** What if nobody could lie?
+**Caption option:** Imagine a world without lying.
 
-**Editorial rationale / caveat:** Interesting law; image alone cannot establish premise. Prefer text-led discussion.
+**Vetting / dependency:** Brief text essential; conceptual custom law.
 
-### R38 — A society without money [HOLD · 3/4/5]
-**Visual prompt:** Vivid market where customers exchange goods rather than money, but the absence of currency is visually ambiguous.
+### R38 — Currency is absurd [LEAD · 5/5/5/5]
+**Previous concept:** A society without money (HOLD). **Visual prompt:** Market stall where shoppers hand over enormous sacks of identical potatoes to buy a tiny item; vendor weighs them professionally.
 
-**Optional on-image words:** What if money vanished?
+**Caption option:** The economy is doing fine.
 
-**Editorial rationale / caveat:** Institutions; needs too much exposition for meme image.
+**Vetting / dependency:** World economic rules; potatoes clearly currency via exchange.
 
-### R39 — The butterfly effect [HOLD · 3/4/5]
-**Visual prompt:** A tiny decision changes a distant city's future in a three-frame montage. Avoid magical glowing connections.
+### R39 — Butterfly effect [QUEUE · 4/5/4/4]
+**Previous concept:** The butterfly effect (HOLD). **Visual prompt:** One tiny plant sprouting through cracked empty street; match to entire city reclaimed by the same plant type; avoid magical causes.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Causality; arbitrary cause/effect would be confusing. Only use a verified, specific chain.
+**Vetting / dependency:** Visible ecological consequence replaces vague chain.
 
-### R40 — The secret treaty [REJECT · 2/4/5]
-**Visual prompt:** A diplomat sees a treaty signed under a false identity while a crowd celebrates.
+### R40 — Municipal dragon permit [LEAD · 5/5/5/5]
+**Previous concept:** The secret treaty (REJECT). **Visual prompt:** Dragon-sized applicant at ordinary city permit desk; clerk slides a huge application form toward its claw.
 
-**Optional on-image words:** None.
+**Caption option:** The application is pending.
 
-**Editorial rationale / caveat:** Hidden identity cannot be inferred without backstory or readable document. Do not generate.
+**Vetting / dependency:** Institutional logic replaces incomprehensible treaty.
 
+## SMAU OS
 
-## SMAU OS (10)
+### S01 — Contact name [LEAD · 5/5/5/5]
+**Previous concept:** The contact name (LEAD). **Visual prompt:** Two clear editorial contact cards with same couple portrait: her phone 'My husband'; his phone 'Do not answer'. No fake app chrome.
 
-### S01 — The contact name [LEAD · 5/5/5]
-**Visual prompt:** Two fictional phone contact screens side by side: her screen says 'My husband'; his screen says 'Do not answer' for her. Use real authored app screens or clearly illustrative text cards, exact readable text.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Instant contradiction; exact text necessary.
 
-**Editorial rationale / caveat:** Relationship asymmetry; immediate drama.
+### S02 — The missing person texts [LEAD · 5/5/5/5]
+**Previous concept:** The missing person texts (LEAD). **Visual prompt:** Phone receives 'I'm outside.' beside an original missing-person poster showing sender's matching portrait; only key words readable.
 
-### S02 — The missing person texts [LEAD · 5/5/5]
-**Visual prompt:** Fictional phone with one incoming message 'I'm outside.' Behind it a missing-person poster with matching portrait. Keep only essential readable words.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Fictional mystery with explicit evidence.
 
-**Editorial rationale / caveat:** Interactive phone mystery; fictional illustration, not real person.
+### S03 — Public versus private [LEAD · 5/5/5/5]
+**Previous concept:** Public versus private (LEAD). **Visual prompt:** Same couple in smiling public photo above oversized private message from her to him: 'Please stop pretending.' Both visible in one image.
 
-### S03 — Public versus private [LEAD · 5/5/5]
-**Visual prompt:** Split: celebrity public feed smiling with partner; private messages to same partner: 'Please stop pretending.' Use original characters and actual or clearly stylized phone frames.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Show the actual reveal; replaces vague notification.
 
-**Editorial rationale / caveat:** Public/private phone lives and contradiction.
+### S04 — Wrong chat [LEAD · 5/5/5/5]
+**Previous concept:** Wrong chat (LEAD). **Visual prompt:** Wedding group chat with one message 'Don't tell the bride.' Immediately below, bride replies 'I'm in this chat.' Plain large typesetting.
 
-### S04 — Wrong chat [LEAD · 5/5/5]
-**Visual prompt:** Fictional group chat titled 'Wedding guests'; one message says 'She still doesn't know.' Bride's own avatar visible in group.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Explicit payoff, no hidden role.
 
-**Editorial rationale / caveat:** Phone storytelling, immediate dramatic irony.
+### S05 — Phone left behind [QUEUE · 4/5/4/4]
+**Previous concept:** The phone left behind (LEAD). **Visual prompt:** Abandoned ring on table next to phone with message 'I took the earlier flight.' One clear scene.
 
-### S05 — The phone left behind [LEAD · 5/5/4]
-**Visual prompt:** Phone on a restaurant table next to an abandoned engagement ring; a new notification reads 'I'm at the airport.' Cinematic crop, legible notification.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Serious clue; no invented backstory required.
 
-**Editorial rationale / caveat:** Fictional phone as evidence; no extra lore.
+### S06 — Three phones [LEAD · 4/5/4/5]
+**Previous concept:** Three phones, one person (LEAD). **Visual prompt:** Three large contrasting genuine or editorial views of same original character: public photo, family thread, private note with mundane grocery list.
 
-### S06 — Three phones, one person [LEAD · 5/4/5]
-**Visual prompt:** Three screens from the same fictional character: celebrity public profile, family chat, private notes; matching portrait. Use real captured screens if available.
+**Caption option:** A publicist cannot fix the grocery list.
 
-**Optional on-image words:** One person. Three lives.
+**Vetting / dependency:** Public/private identity; verify real multi-phone claims.
 
-**Editorial rationale / caveat:** Phone contexts and authorship.
+### S07 — Unsent message [LEAD · 5/5/4/5]
+**Previous concept:** The unsent message (QUEUE). **Visual prompt:** Wedding photo of recipient with another person above draft 'I still love you.' Large readable text, no extra chats.
 
-### S07 — The unsent message [QUEUE · 5/4/5]
-**Visual prompt:** Fictional chat composer shows 'I still love you.' Above, a clear wedding photo of the recipient with someone else. One phone, big text.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Immediate stakes, no caption needed.
 
-**Editorial rationale / caveat:** Interactive storytelling and private traces.
+### S08 — Breakup logistics [LEAD · 5/5/5/5]
+**Previous concept:** The entire romance on a phone (QUEUE). **Visual prompt:** Two oversized messages: 'We're over.' / 'Okay. Who gets the air fryer?' Clean phone layout.
 
-### S08 — The entire romance on a phone [QUEUE · 5/4/4]
-**Visual prompt:** Triptych of first message, couple photo, archived chat. Minimal labels and consistent faces.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Believable mundane consequence, dry delivery.
 
-**Editorial rationale / caveat:** Phone-based narrative arc; avoid overly small text.
+### S09 — A fictional influencer [LEAD · 5/5/5/5]
+**Previous concept:** A character in your pocket (QUEUE). **Visual prompt:** Original influencer's polished photo contrasted with raw behind-the-scenes photo of elaborate temporary backdrop propped in cramped room.
 
-### S09 — A character in your pocket [QUEUE · 4/4/5]
-**Visual prompt:** Show one fictional person represented by their profile, their photo gallery and a distinctive note in a tasteful graphic, using actual screen captures.
+**Caption option:** The apartment has one good wall.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Parody of curated mobile life.
 
-**Editorial rationale / caveat:** Creator use case; requires good real UI assets.
+### S10 — Fictional app ad [LEAD · 5/5/5/4]
+**Previous concept:** A life reconstructed (HOLD). **Visual prompt:** Believable ad for an imaginary app that tells you who you are avoiding; one large alert 'You are avoiding: everyone.' No claim it exists in SMAU.
 
-### S10 — A life reconstructed [HOLD · 3/4/5]
-**Visual prompt:** A mosaic of calendar, notes, photos and calls reconstructs a fictional resident's day.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Deadpan satire; conceptual fictional ad.
 
-**Editorial rationale / caveat:** Too many small screens; use a carousel with one reveal per slide instead.
+## Pagewright
 
+### P01 — Continuity error [LEAD · 5/5/5/5]
+**Previous concept:** The plot hole (LEAD). **Visual prompt:** Two close portraits same distinctive fictional character: green eyes in Chapter 2, blue eyes in Chapter 20. Only chapter labels.
 
-## Pagewright (10)
+**Caption option:** Apparently he has seasonal eyes.
 
-### P01 — The plot hole [LEAD · 5/5/5]
-**Visual prompt:** Simple two-panel illustrated manuscript: chapter 2 shows a green-eyed character; chapter 20 shows blue eyes. Huge labels 'Chapter 2' and 'Chapter 20' only.
+**Vetting / dependency:** Recognizable writer problem; no fake automated detection.
 
-**Optional on-image words:** None.
+### P02 — Nearly finished [LEAD · 5/5/5/5]
+**Previous concept:** Editing one sentence for an hour (LEAD). **Visual prompt:** Writer under an architectural, ceiling-high structure of paper revisions; serious editorial photograph, no coffee or cute face.
 
-**Editorial rationale / caveat:** Continuity problems writers instantly recognize; avoid claiming automated detection unless verified.
+**Caption option:** It's nearly finished.
 
-### P02 — Editing one sentence for an hour [LEAD · 5/5/5]
-**Visual prompt:** Meme: clock reads 9:00, writer changes one word; clock reads 10:00, writer changes it back. Use two uncluttered panels, minimal text.
+**Vetting / dependency:** Explicit owner-endorsed; replaces rejected shut/closed comic.
 
-**Optional on-image words:** None.
+### P03 — Final drafts [LEAD · 5/5/5/5]
+**Previous concept:** Draft names (LEAD). **Visual prompt:** Large desktop file names FINAL, FINAL2, FINAL_REAL, FINAL_REAL_FINAL; no cartoon or fake app UI.
 
-**Editorial rationale / caveat:** Revision humor; caption connects to editorial workflow.
+**Caption option:** There are more.
 
-### P03 — Draft names [LEAD · 5/5/5]
-**Visual prompt:** Graphic of absurdly named file cards 'FINAL', 'FINAL2', 'FINAL_REAL', 'FINAL_REAL_FINAL'; next panel orderly edition cards from real Pagewright or an illustrative layout.
+**Vetting / dependency:** Dry version chaos; use genuine Pagewright separately if desired.
 
-**Optional on-image words:** None.
+### P04 — Phone writer [LEAD · 4/5/4/5]
+**Previous concept:** Write anywhere (LEAD). **Visual prompt:** Actual Pagewright editor in person's hand while waiting in parked car, quiet candid composition.
 
-**Editorial rationale / caveat:** Edition management and version chaos.
+**Caption option:** The chapter is coming with me.
 
-### P04 — Write anywhere [LEAD · 5/5/5]
-**Visual prompt:** One split image: author typing their novel on a phone while sitting in a parked car waiting; manuscript continuation on the same phone at home. Actual editor inset where possible.
+**Vetting / dependency:** Genuine mobile use, no sync claim.
 
-**Optional on-image words:** Your novel goes with you.
+### P05 — Missing chapter [LEAD · 4/5/4/5]
+**Previous concept:** The missing chapter (LEAD). **Visual prompt:** One empty page beside authentic recovery history and restored text; no staged horror reaction.
 
-**Editorial rationale / caveat:** Mobile-first audience; no cloud-sync implication.
+**Caption option:** None beyond factual product context.
 
-### P05 — The missing chapter [LEAD · 5/4/5]
-**Visual prompt:** Writer staring in horror at an empty chapter, then visible genuine revision history beside restored text. Only use actual recovery UI for proof.
+**Vetting / dependency:** Useful evidence; verify recovery path.
 
-**Optional on-image words:** None.
+### P06 — Repeated word [LEAD · 5/5/5/5]
+**Previous concept:** Your word again (LEAD). **Visual prompt:** Oversized passage where 'just' repeats absurdly often; highlight manually or with actual concordance.
 
-**Editorial rationale / caveat:** Revision recovery; verify exact recovery path.
+**Caption option:** I just noticed something.
 
-### P06 — Your word again [LEAD · 5/4/5]
-**Visual prompt:** Large manuscript excerpt with repeated 'just' highlighted in several consecutive sentences, adjacent real vocabulary/concordance crop if available.
+**Vetting / dependency:** Specific writer habit, minimal text.
 
-**Optional on-image words:** Just. Just. Just.
+### P07 — Changed meaning [LEAD · 5/5/4/5]
+**Previous concept:** Different draft, different meaning (QUEUE). **Visual prompt:** Two clean sentences 'He waited for her.' / 'He waited until she was alone.' Changed words stand out.
 
-**Editorial rationale / caveat:** Manuscript analysis; audience instantly recognizes habit.
+**Caption option:** None beyond factual product context.
 
-### P07 — Different draft, different meaning [QUEUE · 5/4/5]
-**Visual prompt:** Minimal typography comparison: 'He waited for her.' versus 'He waited until she was alone.' Highlight changed words using real comparison view or an explicitly illustrative card.
+**Vetting / dependency:** Serious literary contrast, no fake UI.
 
-**Optional on-image words:** None.
+### P08 — The character refuses [LEAD · 5/5/5/4]
+**Previous concept:** Writer versus character (QUEUE). **Visual prompt:** Author has written a sensible outline; their fictional character calmly sits on it like a cat, preventing access. No angry cartoon.
 
-**Editorial rationale / caveat:** Edition comparison; distinct new example.
+**Caption option:** The outline was optimistic.
 
-### P08 — Writer versus character [QUEUE · 5/4/4]
-**Visual prompt:** Humorous illustration: writer erases scene; fictional character on other side of page angrily grabs the pen. No words.
+**Vetting / dependency:** Author control versus character logic.
 
-**Optional on-image words:** None.
+### P09 — Chapter outlier [LEAD · 5/5/5/5]
+**Previous concept:** The chapter map (QUEUE). **Visual prompt:** Actual sample chapter length chart with one enormous bar; no cartoon or unnecessary labels.
 
-**Editorial rationale / caveat:** Author relatability; caption must connect to product.
+**Caption option:** That chapter has its own chapter.
 
-### P09 — The chapter map [QUEUE · 5/4/5]
-**Visual prompt:** Real chapter length chart with one absurdly tall chapter bar; beside it author side-eyeing a mountain of paper. Use actual sample data, not invented analytics proof.
+**Vetting / dependency:** Real analysis; verify sample data.
 
-**Optional on-image words:** None.
+### P10 — The cast multiplies [LEAD · 5/5/5/5]
+**Previous concept:** Voice fingerprint (HOLD). **Visual prompt:** Writer at desk facing a line of increasingly numerous original characters waiting outside door, like a public office.
 
-**Editorial rationale / caveat:** Manuscript Atlas; contrast readable at thumbnail size.
+**Caption option:** It was supposed to be two people.
 
-### P10 — Voice fingerprint [HOLD · 3/4/5]
-**Visual prompt:** Compare two characters' distinct dialogue rhythms as text strips with real analysis view.
+**Vetting / dependency:** Scope and ensemble management; no personal claim.
 
-**Optional on-image words:** None.
+## TomeFoolery
 
-**Editorial rationale / caveat:** Useful but text-heavy; reserve for carousel/technical audience.
+### T01 — Desired bookshelf [LEAD · 5/5/4/5]
+**Previous concept:** The digital bookshelf you want (LEAD). **Visual prompt:** Beautiful close crop of real customized digital book covers; strong individual designs, no generic fantasy clutter.
 
+**Caption option:** None beyond factual product context.
 
-## TomeFoolery (10)
+**Vetting / dependency:** Actual collection aspiration; verify captures.
 
-### T01 — The digital bookshelf you want [LEAD · 5/5/5]
-**Visual prompt:** A richly personalized library of actual customized TomeFoolery book covers, with one oversized favorite in foreground. If UI cannot support composition, use conceptual physical library clearly labeled in caption.
+### T02 — Four bindings [LEAD · 5/5/5/5]
+**Previous concept:** Same book, four covers (LEAD). **Visual prompt:** Four genuine custom versions of one public-domain title displayed like collector editions.
 
-**Optional on-image words:** None.
+**Caption option:** Same book. Obviously different.
 
-**Editorial rationale / caveat:** Book ownership and customization; visually aspirational.
+**Vetting / dependency:** Customization; no invented features.
 
-### T02 — Same book, four covers [LEAD · 5/5/5]
-**Visual prompt:** Four dramatically different actual custom bindings of the same title aligned like a collector's edition display; restrained backdrop.
+### T03 — One more chapter [LEAD · 5/5/5/4]
+**Previous concept:** One more chapter (LEAD). **Visual prompt:** Reader in bed at dawn, book still open on phone; clock at 5:42; natural expression.
 
-**Optional on-image words:** Which would you choose?
+**Caption option:** That went poorly.
 
-**Editorial rationale / caveat:** Book customization and engagement.
+**Vetting / dependency:** Dry observation, use genuine reader if visible.
 
-### T03 — One more chapter [LEAD · 5/5/5]
-**Visual prompt:** A person reading a beautifully typeset phone book in bed; clock reads 3:07 AM, dawn creeping in. No clutter or fake interface.
+### T04 — Ribbon [LEAD · 4/5/4/5]
+**Previous concept:** A ribbon you can touch (LEAD). **Visual prompt:** Matched macro physical ribbon and real digital ribbon, same angle and color.
 
-**Optional on-image words:** One more chapter.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Reader relatability; use real reader capture for screen.
+**Vetting / dependency:** Distinctive tangible feature; no caption required.
 
-### T04 — A ribbon you can touch [LEAD · 5/4/5]
-**Visual prompt:** Close-up actual reader ribbon curved across a page; paired with a physical ribbon in a real book. Matching color and angle.
+### T05 — Shelf before and after [LEAD · 4/5/4/5]
+**Previous concept:** The shelf before and after (LEAD). **Visual prompt:** Same actual collection in plain and customized versions; preserve exact titles.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Tactile reading; instantly visual.
+**Vetting / dependency:** Verifiable result, no fake makeover.
 
-### T05 — The shelf before and after [LEAD · 5/4/5]
-**Visual prompt:** Two matched actual library views: plain covers versus customized coherent collection, same books. Avoid exaggerating what's implemented.
+### T06 — Nothing to read [LEAD · 5/5/5/5]
+**Previous concept:** Book hoarder (QUEUE). **Visual prompt:** Person surrounded by hundreds of unread books browsing another book on phone; realistic expression.
 
-**Optional on-image words:** None.
+**Caption option:** There's nothing to read.
 
-**Editorial rationale / caveat:** Customization benefit; before/after.
+**Vetting / dependency:** Explicit owner-endorsed.
 
-### T06 — Book hoarder [QUEUE · 5/4/4]
-**Visual prompt:** A tiny reader sits beneath a precariously tall stack of books, phone library open; lighthearted original illustration.
+### T07 — Book with history [LEAD · 4/5/4/5]
+**Previous concept:** A book with history (QUEUE). **Visual prompt:** Beautiful worn physical book with marginalia and bookplate next to genuine digital equivalents where available.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Reader culture, caption ties to digital library.
+**Vetting / dependency:** Personal reading history; no fabricated marks.
 
-### T07 — A book with history [QUEUE · 5/4/5]
-**Visual prompt:** Macro composition of actual bookplate, bookmarks and favorite marked passage, or physical objects as a conceptual editorial still life.
+### T08 — Paperback on train [QUEUE · 4/4/4/5]
+**Previous concept:** Paperback versus phone (QUEUE). **Visual prompt:** Actual phone reader with public-domain passage beside physical paperback same passage, commuter scene.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Personal collection and history; verify features.
+**Vetting / dependency:** Portable reading; quieter product demo.
 
-### T08 — Paperback versus phone [QUEUE · 5/4/4]
-**Visual prompt:** Physical paperback being read on a train; matched second image of actual TomeFoolery reader showing the same public-domain excerpt on phone.
+### T09 — The collector's award [LEAD · 4/5/4/5]
+**Previous concept:** Reading streak ritual (QUEUE). **Visual prompt:** Museum-quality display of genuine earned cosmetic or bookplate, treated like precious artifact.
 
-**Optional on-image words:** None.
+**Caption option:** A perfectly normal level of attachment.
 
-**Editorial rationale / caveat:** Portable book experience.
+**Vetting / dependency:** Reward culture; verify real item.
 
-### T09 — Reading streak ritual [QUEUE · 4/4/5]
-**Visual prompt:** Actual achievements or reading goal visual presented as a collector's stamp card; only actual earned rewards, no fake numbers.
+### T10 — The unread inheritance [LEAD · 5/5/5/4]
+**Previous concept:** Bookmarks vs ribbon (HOLD). **Visual prompt:** Elegant will-reading room; lawyer presents absurdly long list of books, heirs stare at floor-to-ceiling unread collection.
 
-**Optional on-image words:** None.
+**Caption option:** The reading list is hereditary.
 
-**Editorial rationale / caveat:** Reading motivation; less universal than shelf imagery.
+**Vetting / dependency:** Book accumulation satire, not a feature claim.
 
-### T10 — Bookmarks vs ribbon [HOLD · 3/4/5]
-**Visual prompt:** Two screenshots with multiple saved places and movable ribbon.
+## LifeForm
 
-**Optional on-image words:** None.
+### L01 — Another responsibility [LEAD · 5/5/5/5]
+**Previous concept:** You came back (LEAD). **Visual prompt:** Tiny original digital creature sits expectantly beside giant monitor while owner tries to work; both serious, no pleading eyes.
 
-**Editorial rationale / caveat:** Already covered in approved batch; revisit only with new visual demonstration.
+**Caption option:** I created another responsibility.
 
+**Vetting / dependency:** Explicit owner-endorsed calibration.
 
-## LifeForm (10)
+### L02 — Draw it, meet it [LEAD · 5/5/4/5]
+**Previous concept:** Draw it, meet it (LEAD). **Visual prompt:** Rough original creature sketch beside the same creature standing in miniature room; distinctive silhouette.
 
-### L01 — You came back [LEAD · 5/5/5]
-**Visual prompt:** Tiny original digital creature has been sitting beside an empty chair; next panel it rushes toward arriving owner with visible excitement. Illustration, no UI.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Creator appeal, no fake UI.
 
-**Editorial rationale / caveat:** Attachment and persistence; do not promise unverified behavior.
+### L03 — Desktop roommate [LEAD · 5/5/5/5]
+**Previous concept:** Your desktop roommate (LEAD). **Visual prompt:** Tiny being has annexed valuable desk space with bed and furnishings; owner types around it.
 
-### L02 — Draw it, meet it [LEAD · 5/5/5]
-**Visual prompt:** Left: a simple hand-drawn original creature sketch; right: same creature alive in a little room, waving. No invented product UI.
+**Caption option:** It pays nothing.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Domestic absurdity and companionship.
 
-**Editorial rationale / caveat:** Creator fantasy, personal digital beings.
+### L04 — Years together [LEAD · 4/5/4/5]
+**Previous concept:** The same creature grew up (LEAD). **Visual prompt:** Same owner and creature in three matched portraits, owner ages; creature remains recognizable, no implied aging rules.
 
-### L03 — Your desktop roommate [LEAD · 5/5/5]
-**Visual prompt:** A miniature creature asleep on a tiny bed beside a giant computer keyboard; warm cozy composition.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Serious attachment and persistence.
 
-**Editorial rationale / caveat:** Desktop companionship; conceptual visual.
+### L05 — Different personalities [LEAD · 5/5/5/5]
+**Previous concept:** Every creature is different (LEAD). **Visual prompt:** Four creatures face same harmless toy; one studies it, one uses it as chair, one ignores it, one dismantles it; no cutesy reaction faces.
 
-### L04 — The same creature grew up [LEAD · 5/5/5]
-**Visual prompt:** Three matched frames of a small creature and the same companion at different stages of life, familiar room behind them.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Personality through specific action.
 
-**Editorial rationale / caveat:** History and attachment; growth is conceptual unless verified.
+### L06 — A room of its own [LEAD · 4/5/4/5]
+**Previous concept:** A room of its own (QUEUE). **Visual prompt:** Tiny creature sits in bare room next to lavish room it has been given; focus on real environment authoring where verified.
 
-### L05 — Every creature is different [LEAD · 5/4/5]
-**Visual prompt:** Four original creatures react differently to the same harmless toy: curious, delighted, shy, indifferent. Simple four-panel cartoon.
+**Caption option:** The rent is theoretical.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Authored environment, dry contrast.
 
-**Editorial rationale / caveat:** Individual personalities.
+### L07 — The disputed chair [LEAD · 5/5/5/5]
+**Previous concept:** Tiny drama (QUEUE). **Visual prompt:** Two tiny beings occupy opposite ends of one chair, dozens of empty chairs nearby; solemn standoff.
 
-### L06 — A room of its own [QUEUE · 5/4/5]
-**Visual prompt:** Two views of an empty little room and the same room thoughtfully furnished around a distinct creature. Use actual creator captures if available.
+**Caption option:** There are other chairs.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Relationship humor, simple staging.
 
-**Editorial rationale / caveat:** User-authored environments.
+### L08 — OC has a life [LEAD · 5/5/5/5]
+**Previous concept:** Your OC has a life (QUEUE). **Visual prompt:** Original character's dramatic battle concept sheet beside tiny version quietly washing dishes in room.
 
-### L07 — Tiny drama [QUEUE · 5/4/4]
-**Visual prompt:** Two original creatures stare at the same last cookie; one offers it to the other. Silent two-panel comic.
+**Caption option:** Off duty.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Authored identity, life beyond spectacle.
 
-**Editorial rationale / caveat:** Companionship and relationships; conceptual.
+### L09 — Sprite to motion [QUEUE · 4/4/4/5]
+**Previous concept:** Sprite to motion (QUEUE). **Visual prompt:** Actual sprite sheet plus three big motion poses from verified tooling, no tiny editor controls.
 
-### L08 — Your OC has a life [QUEUE · 5/4/4]
-**Visual prompt:** A fictional character's original concept sheet beside a small stylized digital version reading a book alone in its room.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Creator proof, not fake feature.
 
-**Editorial rationale / caveat:** Writers/artists and authored identity.
+### L10 — Creature's archive [LEAD · 4/5/4/5]
+**Previous concept:** Memory changes behavior (HOLD). **Visual prompt:** A tiny creature stands amid framed photos of itself in ordinary daily situations, like a serious family archive.
 
-### L09 — Sprite to motion [QUEUE · 4/4/5]
-**Visual prompt:** Actual sprite sheet with one creature followed by three clear motion poses, based on implemented animation tooling.
+**Caption option:** It has documentation.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** History and memory as art, verify any actual gallery capability.
 
-**Editorial rationale / caveat:** Creator workflow; visual demonstration.
+## Dig a Crystal!
 
-### L10 — Memory changes behavior [HOLD · 3/4/5]
-**Visual prompt:** Creature sees a familiar red toy and reacts to a remembered event in a thought bubble.
+### D01 — Extracted intact [LEAD · 5/5/4/5]
+**Previous concept:** Before and after extraction (LEAD). **Visual prompt:** Same amethyst cluster in rock then intact in field case, genuine playtest or clearly illustrative mineral art.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Abstract memory is difficult to read without explanation; use a short animation or caption-led post.
+**Vetting / dependency:** Discovery payoff; verify actual game.
 
+### D02 — One more strike [LEAD · 5/5/5/5]
+**Previous concept:** Would you risk another strike? (LEAD). **Visual prompt:** Chisel poised at edge of exposed beautiful specimen, rock seam obvious, no magical effect.
 
-## Dig a Crystal! (10)
+**Caption option:** This seems like a bad idea.
 
-### D01 — Before and after extraction [LEAD · 5/5/5]
-**Visual prompt:** Matched close-up of an amethyst cluster embedded in rock and the same intact cluster in a field case. Use genuine playtest captures for gameplay version; conceptual mineral illustration otherwise.
+**Vetting / dependency:** Tension and risk; verify mechanic.
 
-**Optional on-image words:** None.
+### D03 — Two finds [LEAD · 5/5/4/5]
+**Previous concept:** Two finds (LEAD). **Visual prompt:** Enormous imperfect specimen beside small pristine one; both geologically plausible.
 
-**Editorial rationale / caveat:** Core discovery payoff.
+**Caption option:** None beyond factual product context.
 
-### D02 — Would you risk another strike? [LEAD · 5/5/5]
-**Visual prompt:** Two intact-looking rock seams and exposed beautiful crystal; a chisel poised near it, high-tension close-up, no invented UI.
+**Vetting / dependency:** Collector preferences without forced question.
 
-**Optional on-image words:** One more strike?
+### D04 — Collection shelf [LEAD · 5/5/4/5]
+**Previous concept:** The collection shelf (LEAD). **Visual prompt:** Empty exhibition shelf followed by visually spectacular collection, verified gameplay if claimed.
 
-**Editorial rationale / caveat:** Risk and skill; claim only verified mechanics.
+**Caption option:** None beyond factual product context.
 
-### D03 — Two finds [LEAD · 5/5/5]
-**Visual prompt:** Two distinct beautiful amethyst specimens, one small perfect and one huge imperfect, displayed like collector objects.
+**Vetting / dependency:** Reward and beauty, no fake UI.
 
-**Optional on-image words:** Which would you keep?
+### D05 — Ordinary rock surprise [LEAD · 5/5/5/5]
+**Previous concept:** The ordinary rock surprise (LEAD). **Visual prompt:** Dull geode cut open to reveal realistic inner crystals, strong close-up.
 
-**Editorial rationale / caveat:** Collecting preferences, size versus condition; verify traits if game-specific.
+**Caption option:** None beyond factual product context.
 
-### D04 — The collection shelf [LEAD · 5/5/5]
-**Visual prompt:** A satisfying progression from empty exhibit shelf to a stunning mineral collection; actual exhibition screenshots if implemented, otherwise conceptual and labeled in caption.
+**Vetting / dependency:** Visual discovery; no gratuitous glow.
 
-**Optional on-image words:** None.
+### D06 — Specimen portrait [LEAD · 4/5/4/5]
+**Previous concept:** The perfect find (LEAD). **Visual prompt:** Single stunning mineral with natural imperfections lit like fine jewelry; actual specimen card only if verified.
 
-**Editorial rationale / caveat:** Collecting reward.
+**Caption option:** None beyond factual product context.
 
-### D05 — The ordinary rock surprise [LEAD · 5/5/4]
-**Visual prompt:** Two-panel macro illustration: dull geode exterior, then radiant interior with detailed mineral structure. Geologically plausible, no magical glow.
+**Vetting / dependency:** Aspirational collection.
 
-**Optional on-image words:** None.
+### D07 — Intact versus broken [LEAD · 5/5/5/5]
+**Previous concept:** Careful versus careless (QUEUE). **Visual prompt:** Matching intact and fractured crystal beside chisel, two clean frames.
 
-**Editorial rationale / caveat:** Discovery curiosity; caption connects to extraction game.
+**Caption option:** I had a plan.
 
-### D06 — The perfect find [LEAD · 5/4/5]
-**Visual prompt:** Single beautifully lit specimen on a velvet-black background with actual game's specimen card if implemented, otherwise art only.
+**Vetting / dependency:** Dry failure; verify mechanic, fictional collector voice.
 
-**Optional on-image words:** None.
+### D08 — Mineral palette [QUEUE · 4/4/4/4]
+**Previous concept:** Pick your favorite mineral (QUEUE). **Visual prompt:** Four genuinely distinct accurately illustrated mineral habits in large crops, no unnecessary names.
 
-**Editorial rationale / caveat:** Aspirational collection; no invented rarity metrics.
+**Caption option:** None beyond factual product context.
 
-### D07 — Careful versus careless [QUEUE · 5/4/5]
-**Visual prompt:** Two matching illustrative specimens: intact crystal and broken crystal beside a chisel. No blood or clutter.
+**Vetting / dependency:** Interesting variety; verify geology and game inclusion.
 
-**Optional on-image words:** None.
+### D09 — Hidden vein [LEAD · 4/5/4/5]
+**Previous concept:** The hidden vein (QUEUE). **Visual prompt:** Rock cutaway shows beautiful mineral deposit beneath mundane surface.
 
-**Editorial rationale / caveat:** Skill-based extraction; verify damage mechanic.
+**Caption option:** None beyond factual product context.
 
-### D08 — Pick your favorite mineral [QUEUE · 5/4/4]
-**Visual prompt:** Four visually distinct real mineral types rendered accurately, large and clean, minimal names only if needed. Only claim in-game minerals once verified.
+**Vetting / dependency:** Geology and discovery, label illustration.
 
-**Optional on-image words:** None.
+### D10 — Priceless ordinary rock [LEAD · 5/5/5/5]
+**Previous concept:** Gold versus pyrite streak (HOLD). **Visual prompt:** Unremarkable gray rock in ornate museum case with velvet ropes, professionally lit, no cartoon.
 
-**Editorial rationale / caveat:** Collector engagement; no unrelated trivia.
+**Caption option:** I found it myself.
 
-### D09 — The hidden vein [QUEUE · 5/4/5]
-**Visual prompt:** Illustrated cutaway of rock showing a sparkling mineral vein behind plain surface; one visual reveal.
+**Vetting / dependency:** Explicit owner-endorsed; replaces rejected streak trivia.
 
-**Optional on-image words:** None.
+## Handwired
 
-**Editorial rationale / caveat:** Exploration and geology; concept not gameplay.
+### H01 — Before and after [LEAD · 5/5/4/5]
+**Previous concept:** Same business, better website (LEAD). **Visual prompt:** Fictional cluttered site alongside genuinely strong relevant Handwired work, large readable mobile crops.
 
-### D10 — Gold versus pyrite streak [HOLD · 3/3/4]
-**Visual prompt:** Side-by-side mineral streak demonstration.
+**Caption option:** None beyond factual product context.
 
-**Optional on-image words:** None.
+**Vetting / dependency:** Real portfolio proof; clarify fictional before.
 
-**Editorial rationale / caveat:** Educational but not compelling game promotion unless directly tied to a verified appraisal mechanic; owner already rejected it as a lead.
+### H02 — Twelve identities [LEAD · 4/5/4/5]
+**Previous concept:** Twelve sites, twelve identities (LEAD). **Visual prompt:** Actual portfolio hero crops, three per carousel slide, each distinctive and clearly legible.
 
+**Caption option:** None beyond factual product context.
 
-## Handwired (10)
+**Vetting / dependency:** Show work without dumping tiny screens.
 
-### H01 — Same business, better website [LEAD · 5/5/5]
-**Visual prompt:** Before/after with a deliberately fictional weak generic landing page and a genuine relevant Handwired portfolio design. Clearly identify fictional before in caption; compare at phone size.
+### H03 — Phone-first [LEAD · 4/5/4/5]
+**Previous concept:** A website that works on a phone (LEAD). **Visual prompt:** Genuine Handwired website on actual phone-sized viewport, paired with desktop view.
 
-**Optional on-image words:** None.
+**Caption option:** It works on the small rectangle too.
 
-**Editorial rationale / caveat:** Client benefit; do not claim actual redesign unless verified.
+**Vetting / dependency:** Verified responsive design.
 
-### H02 — Twelve sites, twelve identities [LEAD · 5/5/5]
-**Visual prompt:** Fast visual grid of six highly distinct genuine portfolio site hero crops, with a second carousel of six others. Only actual assets; no made-up clients.
+### H04 — Navigation [LEAD · 5/5/5/5]
+**Previous concept:** A menu you can actually find (LEAD). **Visual prompt:** Fictional menu with tiny maze of submenus beside real simple navigation; focus on visible action.
 
-**Optional on-image words:** None.
+**Caption option:** Finding the menu should not be a quest.
 
-**Editorial rationale / caveat:** Portfolio range; no more than six per slide.
+**Vetting / dependency:** Usability with clear proof.
 
-### H03 — A website that works on a phone [LEAD · 5/5/5]
-**Visual prompt:** A genuine Handwired site shown desktop and mobile with the same content, phone dominant. No miniature text-dependent details.
+### H05 — Sketch to site [LEAD · 4/5/4/5]
+**Previous concept:** From sketch to website (LEAD). **Visual prompt:** Authentic sketch or layout draft beside final site, no fabricated process artifacts.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Responsive design; verify actual responsive capture.
+**Vetting / dependency:** Genuine craft evidence.
 
-### H04 — A menu you can actually find [LEAD · 5/4/5]
-**Visual prompt:** Before: fictional tiny illegible navigation; after: genuine clean mobile navigation with one clear action. Large crops, no fake client comparison.
+### H06 — Three different brands [LEAD · 4/5/4/5]
+**Previous concept:** Pick your brand (QUEUE). **Visual prompt:** Three genuinely distinct website hero designs from verified portfolio, large enough to read.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Usability and design service.
+**Vetting / dependency:** Range, no invented clients.
 
-### H05 — From sketch to website [LEAD · 5/4/5]
-**Visual prompt:** Actual design sketch or layout draft paired with its genuine final Handwired page. Use real project provenance.
+### H07 — One beautiful site [LEAD · 4/5/4/5]
+**Previous concept:** One site, close-up (QUEUE). **Visual prompt:** Full-bleed real portfolio hero crop, strongest visual only, restrained frame.
 
-**Optional on-image words:** None.
+**Caption option:** None beyond factual product context.
 
-**Editorial rationale / caveat:** Craftsmanship and process.
+**Vetting / dependency:** Attractive work, no generic sales text.
 
-### H06 — Pick your brand [QUEUE · 5/4/5]
-**Visual prompt:** Three genuine portfolio hero sections with sharply different visual identities. Ask a short optional question in caption, no fake brands.
+### H08 — Contact information dungeon [LEAD · 5/5/5/5]
+**Previous concept:** The impossible contact button (QUEUE). **Visual prompt:** A person with torch descends absurdly long staircase toward tiny CONTACT sign; clean one-point perspective.
 
-**Optional on-image words:** None.
+**Caption option:** Your contact information should not be an unlockable achievement.
 
-**Editorial rationale / caveat:** Attract prospective website clients.
+**Vetting / dependency:** Deadpan specific business pain.
 
-### H07 — One site, close-up [QUEUE · 5/4/5]
-**Visual prompt:** Full-bleed beautiful genuine portfolio hero, cropped to emphasize its strongest visual. Add project name only if appropriate.
+### H09 — Typography [LEAD · 4/5/4/5]
+**Previous concept:** Typography makes the difference (QUEUE). **Visual prompt:** Same short fictional business headline in two visibly contrasting typesetting treatments.
 
-**Optional on-image words:** None.
+**Caption option:** Same words.
 
-**Editorial rationale / caveat:** Simple portfolio spotlight; quality depends on actual asset.
+**Vetting / dependency:** Demonstrate design, no fake client.
 
-### H08 — The impossible contact button [QUEUE · 5/4/4]
-**Visual prompt:** Humorous illustration of customer digging through a maze of website menus to find a phone number; next panel clear visible contact action from genuine site.
+### H10 — Popup ambush [LEAD · 5/5/5/5]
+**Previous concept:** Speed and conversion (HOLD). **Visual prompt:** Fictional phone page entirely buried beneath newsletter, cookie and app-install overlays, tiny sliver of content remains.
 
-**Optional on-image words:** None.
+**Caption option:** I came here to look at the website.
 
-**Editorial rationale / caveat:** Business pain point and usability.
-
-### H09 — Typography makes the difference [QUEUE · 4/4/5]
-**Visual prompt:** Two visually contrasting versions of a fictional small-business headline, one poorly styled, one expertly composed. No invented actual client data.
-
-**Optional on-image words:** None.
-
-**Editorial rationale / caveat:** Design education; visually simple.
-
-### H10 — Speed and conversion [HOLD · 3/4/5]
-**Visual prompt:** A clean chart of page load times and conversions.
-
-**Optional on-image words:** None.
-
-**Editorial rationale / caveat:** Do not generate without genuine measurement and consent; chart cannot be fictional marketing proof.
+**Vetting / dependency:** Visible UX frustration replaces unsupported conversion chart.
