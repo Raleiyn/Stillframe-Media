@@ -25,3 +25,8 @@ Two people witnessing different things is one way to show a world in motion. Rot
 
 ## Keep this guide useful
 Start a concept with one plain sentence: **“The viewer notices ___, then understands or wonders ___.”** If either blank is generic, choose something else. After review, add repeatable lessons here, not blanket bans based on one image. Keep rejected images, private drafts, and approval details out of this public guide. Approval and publishing are separate from passing editorial review.
+
+## Owner voice is a mandatory gate
+Read [CREATIVE-VOICE-AND-ACCEPTANCE.md](editorial/CREATIVE-VOICE-AND-ACCEPTANCE.md) before every generation run. It overrides earlier generic creative advice where the owner has clarified her taste. Use [the revised first 100](editorial/PROMPT-BANK-100.md) and [the additional 100](editorial/PROMPT-BANK-101-200.md); do not use old concept scores as permission to bypass the new gate.
+
+Reject manufactured cuteness, forced relatable writer cartoons, overexplained humor, coy captions that conceal the actual reveal, and generic corporate comedy. No automatic coffee prop. Do not append 'a little comic from' or 'an illustrated story for' mechanically. Deadpan absurdity must be internally consistent and specific; do not simply move the same joke into a new setting. A serious or beautiful image can pass without a joke. Re-score both the actual rendered image and proposed caption under C/I/V/P. Maintain owner approval and private review boundaries. Internal identifiers, implementation details and long explanations belong in the private review record, not the artwork.
