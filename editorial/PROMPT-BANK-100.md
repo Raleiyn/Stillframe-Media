@@ -35,9 +35,9 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 - H03: Phone-first
 
 ## Review totals
-- LEAD: 84
-- QUEUE: 14
-- HOLD: 2
+- LEAD: 61
+- QUEUE: 35
+- HOLD: 4
 
 ## Reality
 
@@ -62,14 +62,20 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Nonhuman agency; avoid fake UI.
 
-### R04 — Time dilation [LEAD · 5/5/4/5]
+### R04 — Time dilation [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** The astronaut's relationship may require labels; keep both ages and identities unmistakable.
+
 **Previous concept:** Time dilation (LEAD). **Visual prompt:** Matched portraits of young astronaut embracing little daughter then same astronaut embracing elderly daughter; repeat locket. Minimal labels 5 years / 60 years only if needed.
 
 **Caption option:** None beyond factual product context.
 
 **Vetting / dependency:** Serious consequence; reject if family relationship unclear.
 
-### R05 — Cat's itinerary [QUEUE · 4/5/4/4]
+### R05 — Cat's itinerary [QUEUE · 4/4/4/4]
+
+**Second-pass decision:** A cat being fed is recognizable but not inherently remarkable; don't use generic neon imagery.
+
 **Previous concept:** Cat in Tokyo (LEAD). **Visual prompt:** Low-angle view of stray cat walking past commuters; a restaurant worker holds door open and places a bowl down; documentary style.
 
 **Caption option:** Employment was never necessary.
@@ -90,7 +96,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Perspective reversal; cultural consistency required.
 
-### R08 — Celebrity's real evening [LEAD · 5/5/5/4]
+### R08 — Celebrity's real evening [QUEUE · 5/4/4/4]
+
+**Second-pass decision:** A public/private contrast needs the exact formal outfit and ordinary action; weaker than the SMAU message reveals.
+
 **Previous concept:** The secret celebrity (LEAD). **Visual prompt:** Red carpet star in elaborate gown; next frame same gown at home, star doing dishes with rubber gloves.
 
 **Caption option:** The afterparty.
@@ -125,7 +134,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Explicit owner-endorsed calibration.
 
-### R13 — Empire at breakfast [QUEUE · 4/5/4/4]
+### R13 — Empire at breakfast [QUEUE · 4/4/4/4]
+
+**Second-pass decision:** The viewer may not recognize inheritance; prioritize the visible mismatch between school and official obligations.
+
 **Previous concept:** The impossible inheritance (LEAD). **Visual prompt:** A school-age heir in uniform sits at breakfast surrounded by suited officials awaiting signature; enormous palace behind.
 
 **Caption option:** School starts in twenty minutes.
@@ -139,14 +151,20 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Custom physics with logical consequences.
 
-### R15 — House through time [LEAD · 4/5/4/5]
+### R15 — House through time [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** Quiet observation rather than an attention-grabbing joke; reserve for a varied feed.
+
 **Previous concept:** Observer across generations (LEAD). **Visual prompt:** Exact same house exterior under three radically different generations of occupants; tree grows and façade changes naturally.
 
 **Caption option:** None beyond factual product context.
 
 **Vetting / dependency:** Quiet observation; strong visual time anchor.
 
-### R16 — Wedding guest [LEAD · 5/5/5/4]
+### R16 — Wedding guest [QUEUE · 5/4/4/4]
+
+**Second-pass decision:** Bouquet-catching and relationship conflict must occupy the same clear frame.
+
 **Previous concept:** The rival's wedding (LEAD). **Visual prompt:** A guest catches bouquet while the bride and groom have an obvious public argument; guest quietly sets bouquet down.
 
 **Caption option:** On second thought.
@@ -160,7 +178,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Observation and scale, no obligatory player.
 
-### R18 — Enemy brothers [HOLD · 4/4/4/5]
+### R18 — Enemy brothers [HOLD · 3/4/4/5]
+
+**Second-pass decision:** Matching family photos may not establish brotherhood at feed size. Do not generate until the relationship is readable without lore.
+
 **Previous concept:** Two sides of the same war (LEAD). **Visual prompt:** Two opposing uniformed adult soldiers face one another, each recognizes same family portrait; use minimal label Brothers only if needed.
 
 **Caption option:** None beyond factual product context.
@@ -195,7 +216,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Serious sense of place; no stock sci-fi glow.
 
-### R23 — World while absent [LEAD · 5/5/4/5]
+### R23 — World while absent [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** The laptop/city metaphor risks an abstract tech advertisement; make actual activity, not a glowing diorama, the point.
+
 **Previous concept:** The world without you (LEAD). **Visual prompt:** Closed laptop foreground, miniature illustrated city behind it visibly going about life, not literal software display.
 
 **Caption option:** Nobody waited.
@@ -216,7 +240,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Conceptual natural force; no implied disaster mechanics.
 
-### R26 — Town becomes city [LEAD · 4/5/4/5]
+### R26 — Town becomes city [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** Familiar growth montage; reserve as serious visual variety, not comedy.
+
 **Previous concept:** The town that grew (QUEUE). **Visual prompt:** Same aerial site from small settlement to dense city; clear road and river anchor, no unnecessary years.
 
 **Caption option:** None beyond factual product context.
@@ -230,7 +257,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Serious possible lives, not fixed scripted branches.
 
-### R28 — Ghost at dinner [LEAD · 5/5/5/4]
+### R28 — Ghost at dinner [QUEUE · 4/4/5/4]
+
+**Second-pass decision:** Ghost needs an unmistakable visual distinction; food-related caption is optional, not the central premise.
+
 **Previous concept:** The ghost observer (QUEUE). **Visual prompt:** Translucent ancestor watches family dinner from unoccupied chair, guests oblivious; no horror clichés.
 
 **Caption option:** They still overcook it.
@@ -244,14 +274,20 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Object continuity; clear fixed camera.
 
-### R30 — Rumor becomes expensive [HOLD · 4/4/4/5]
+### R30 — Rumor becomes expensive [HOLD · 3/4/4/5]
+
+**Second-pass decision:** Too many steps between rumor and outcome. Replace with a single readable consequence before production.
+
 **Previous concept:** A rumor changes a life (QUEUE). **Visual prompt:** Two oversized fictional phone messages: 'CEO resigning?' then an empty office with movers boxing up the CEO's things while CEO stares at phone.
 
 **Caption option:** He was on vacation.
 
 **Vetting / dependency:** Information consequence; hold if text/cause unclear.
 
-### R31 — Stolen invention [QUEUE · 4/5/4/4]
+### R31 — Stolen invention [HOLD · 3/4/4/4]
+
+**Second-pass decision:** Matching prototypes do not prove who stole what; payoff depends on unseen history.
+
 **Previous concept:** The stolen invention (QUEUE). **Visual prompt:** Rival accepting trophy for peculiar machine while its inventor in audience holds identical working miniature, both visible.
 
 **Caption option:** Glad it works.
@@ -279,7 +315,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** World rules and specificity, no fake feature.
 
-### R35 — The idea spreads [LEAD · 4/5/4/5]
+### R35 — The idea spreads [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** Readable only if the chair silhouette is genuinely unusual; don't turn it into a generic trend diagram.
+
 **Previous concept:** Be the idea (QUEUE). **Visual prompt:** Same absurdly distinctive three-legged chair appears in inventor's sketch, storefront and finally mass-produced in offices.
 
 **Caption option:** It caught on.
@@ -293,7 +332,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Objects and history, quieter visual.
 
-### R37 — Truth in court [QUEUE · 4/4/4/5]
+### R37 — Truth in court [HOLD · 3/4/4/5]
+
+**Second-pass decision:** An honest confession alone does not communicate a world where lies are impossible; requires a different premise.
+
 **Previous concept:** No one can lie (HOLD). **Visual prompt:** Courtroom witness under oath; short exact bubble 'Yes, I stole it.' Defendant is the witness; lawyer holds head in hands.
 
 **Caption option:** Imagine a world without lying.
@@ -351,21 +393,30 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Explicit payoff, no hidden role.
 
-### S05 — Phone left behind [QUEUE · 4/5/4/4]
+### S05 — Phone left behind [QUEUE · 4/4/4/4]
+
+**Second-pass decision:** The ring and flight indicate departure but the relationship is ambiguous; avoid adding an unnecessary mystery.
+
 **Previous concept:** The phone left behind (LEAD). **Visual prompt:** Abandoned ring on table next to phone with message 'I took the earlier flight.' One clear scene.
 
 **Caption option:** None beyond factual product context.
 
 **Vetting / dependency:** Serious clue; no invented backstory required.
 
-### S06 — Three phones [LEAD · 4/5/4/5]
+### S06 — Three phones [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** Three screens can become too small and the publicist joke may need context; split into clear panels.
+
 **Previous concept:** Three phones, one person (LEAD). **Visual prompt:** Three large contrasting genuine or editorial views of same original character: public photo, family thread, private note with mundane grocery list.
 
 **Caption option:** A publicist cannot fix the grocery list.
 
 **Vetting / dependency:** Public/private identity; verify real multi-phone claims.
 
-### S07 — Unsent message [LEAD · 5/5/4/5]
+### S07 — Unsent message [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** Familiar unrequited-love premise, usable as drama rather than comedy.
+
 **Previous concept:** The unsent message (QUEUE). **Visual prompt:** Wedding photo of recipient with another person above draft 'I still love you.' Large readable text, no extra chats.
 
 **Caption option:** None beyond factual product context.
@@ -416,14 +467,20 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Dry version chaos; use genuine Pagewright separately if desired.
 
-### P04 — Phone writer [LEAD · 4/5/4/5]
+### P04 — Phone writer [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** A practical demo, not a joke. Use authentic captures, no staged stock-photo smile.
+
 **Previous concept:** Write anywhere (LEAD). **Visual prompt:** Actual Pagewright editor in person's hand while waiting in parked car, quiet candid composition.
 
 **Caption option:** The chapter is coming with me.
 
 **Vetting / dependency:** Genuine mobile use, no sync claim.
 
-### P05 — Missing chapter [LEAD · 4/5/4/5]
+### P05 — Missing chapter [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** Recovery evidence matters more than the image hook; verify the path and protect sample text.
+
 **Previous concept:** The missing chapter (LEAD). **Visual prompt:** One empty page beside authentic recovery history and restored text; no staged horror reaction.
 
 **Caption option:** None beyond factual product context.
@@ -444,7 +501,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Serious literary contrast, no fake UI.
 
-### P08 — The character refuses [LEAD · 5/5/5/4]
+### P08 — The character refuses [QUEUE · 4/4/4/4]
+
+**Second-pass decision:** A fictional character sitting on paper may look like manufactured whimsy; reject if it needs explanation.
+
 **Previous concept:** Writer versus character (QUEUE). **Visual prompt:** Author has written a sensible outline; their fictional character calmly sits on it like a cat, preventing access. No angry cartoon.
 
 **Caption option:** The outline was optimistic.
@@ -481,7 +541,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Customization; no invented features.
 
-### T03 — One more chapter [LEAD · 5/5/5/4]
+### T03 — One more chapter [QUEUE · 5/4/4/4]
+
+**Second-pass decision:** A very common late-reading meme; reserve rather than lead.
+
 **Previous concept:** One more chapter (LEAD). **Visual prompt:** Reader in bed at dawn, book still open on phone; clock at 5:42; natural expression.
 
 **Caption option:** That went poorly.
@@ -523,7 +586,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Portable reading; quieter product demo.
 
-### T09 — The collector's award [LEAD · 4/5/4/5]
+### T09 — The collector's award [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** The cosmetic needs to be beautiful and the real item identifiable; avoid generic artifact staging.
+
 **Previous concept:** Reading streak ritual (QUEUE). **Visual prompt:** Museum-quality display of genuine earned cosmetic or bookplate, treated like precious artifact.
 
 **Caption option:** A perfectly normal level of attachment.
@@ -560,7 +626,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Domestic absurdity and companionship.
 
-### L04 — Years together [LEAD · 4/5/4/5]
+### L04 — Years together [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** Serious relationship history; not a claim of a working aging mechanic.
+
 **Previous concept:** The same creature grew up (LEAD). **Visual prompt:** Same owner and creature in three matched portraits, owner ages; creature remains recognizable, no implied aging rules.
 
 **Caption option:** None beyond factual product context.
@@ -588,7 +657,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Relationship humor, simple staging.
 
-### L08 — OC has a life [LEAD · 5/5/5/5]
+### L08 — OC has a life [QUEUE · 5/4/4/4]
+
+**Second-pass decision:** The battle-versus-dishes contrast works only if the same character is unmistakable.
+
 **Previous concept:** Your OC has a life (QUEUE). **Visual prompt:** Original character's dramatic battle concept sheet beside tiny version quietly washing dishes in room.
 
 **Caption option:** Off duty.
@@ -602,7 +674,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Creator proof, not fake feature.
 
-### L10 — Creature's archive [LEAD · 4/5/4/5]
+### L10 — Creature's archive [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** Too many tiny photos would obscure the premise; enlarge a few images only.
+
 **Previous concept:** Memory changes behavior (HOLD). **Visual prompt:** A tiny creature stands amid framed photos of itself in ordinary daily situations, like a serious family archive.
 
 **Caption option:** It has documentation.
@@ -646,14 +721,20 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Visual discovery; no gratuitous glow.
 
-### D06 — Specimen portrait [LEAD · 4/5/4/5]
+### D06 — Specimen portrait [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** A beautiful specimen alone is supporting content; lead with an actual discovery or strong absurdity.
+
 **Previous concept:** The perfect find (LEAD). **Visual prompt:** Single stunning mineral with natural imperfections lit like fine jewelry; actual specimen card only if verified.
 
 **Caption option:** None beyond factual product context.
 
 **Vetting / dependency:** Aspirational collection.
 
-### D07 — Intact versus broken [LEAD · 5/5/5/5]
+### D07 — Intact versus broken [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** Clear but familiar before/after; verify damage mechanics; do not repeat D02 immediately.
+
 **Previous concept:** Careful versus careless (QUEUE). **Visual prompt:** Matching intact and fractured crystal beside chisel, two clean frames.
 
 **Caption option:** I had a plan.
@@ -704,7 +785,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Verified responsive design.
 
-### H04 — Navigation [LEAD · 5/5/5/5]
+### H04 — Navigation [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** Keep the fictitious comparison honest and separate from actual portfolio proof.
+
 **Previous concept:** A menu you can actually find (LEAD). **Visual prompt:** Fictional menu with tiny maze of submenus beside real simple navigation; focus on visible action.
 
 **Caption option:** Finding the menu should not be a quest.
@@ -718,7 +802,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Genuine craft evidence.
 
-### H06 — Three different brands [LEAD · 4/5/4/5]
+### H06 — Three different brands [QUEUE · 4/4/4/5]
+
+**Second-pass decision:** Useful portfolio proof only if real designs are legible.
+
 **Previous concept:** Pick your brand (QUEUE). **Visual prompt:** Three genuinely distinct website hero designs from verified portfolio, large enough to read.
 
 **Caption option:** None beyond factual product context.
@@ -739,7 +826,10 @@ Mandatory reading: [Creative voice and acceptance](CREATIVE-VOICE-AND-ACCEPTANCE
 
 **Vetting / dependency:** Deadpan specific business pain.
 
-### H09 — Typography [LEAD · 4/5/4/5]
+### H09 — Typography [QUEUE · 5/4/4/5]
+
+**Second-pass decision:** Design education, not a strong joke; avoid trivial before/after.
+
 **Previous concept:** Typography makes the difference (QUEUE). **Visual prompt:** Same short fictional business headline in two visibly contrasting typesetting treatments.
 
 **Caption option:** Same words.
