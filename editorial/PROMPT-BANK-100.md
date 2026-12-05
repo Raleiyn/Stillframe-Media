@@ -44,8 +44,8 @@ Prepared December 5, 2026. Editorial concept review, not publication approval.
 
 ## Vetting summary
 - LEAD: 57
-- QUEUE: 33
-- HOLD: 9
+- QUEUE: 32
+- HOLD: 10
 - REJECT: 1
 
 The remaining LEAD concepts can follow the shortlist; QUEUE concepts are secondary. Do not generate HOLD/REJECT until their specific issue is resolved. 
@@ -53,9 +53,9 @@ The remaining LEAD concepts can follow the shortlist; QUEUE concepts are seconda
 ## Reality (40)
 
 ### R01 — Wedding interrupted [LEAD · 5/5/5]
-**Visual prompt:** At a wedding, the groom watches the bride kiss another woman in her bridal gown just before walking down the aisle; use a clean split between his view of the waiting altar and her private moment, clear recurring bride styling.
+**Visual prompt:** A bride in a white gown, holding her bouquet, catches her tuxedo-clad groom kissing a bridesmaid through an open door just before the ceremony. One composition with all three faces and roles clear; wedding guests visible beyond the bride. No tiny clue objects.
 
-**Optional on-image words:** What would you do?
+**Optional on-image words:** None.
 
 **Editorial rationale / caveat:** Independent lives, knowledge, choices; avoid implying a scripted event.
 
@@ -276,12 +276,12 @@ The remaining LEAD concepts can follow the shortlist; QUEUE concepts are seconda
 
 **Editorial rationale / caveat:** Object continuity; avoid exclusively medieval imagery by contrasting eras.
 
-### R33 — The wrong person rescued [QUEUE · 4/5/5]
+### R33 — The wrong person rescued [HOLD · 3/5/5]
 **Visual prompt:** Two mountain rescuers reach identical-looking twins at different places in a snowstorm; one rescued twin points urgently toward the other visible nearby. Avoid geographic confusion.
 
 **Optional on-image words:** None.
 
-**Editorial rationale / caveat:** Knowledge and consequence; reject if two-panel blocking is unclear.
+**Editorial rationale / caveat:** Knowledge and consequence; the identity mix-up risks requiring backstory and confusing staging. Hold until a single unmistakable image communicates the stakes.
 
 ### R34 — A city built for robots [QUEUE · 5/4/4]
 **Visual prompt:** A bustling robot-only city where a tiny human tourist is the unusual visitor; friendly humorous composition, not generic neon.
