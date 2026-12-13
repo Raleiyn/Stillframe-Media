@@ -12,3 +12,9 @@ Read in order before each recurring run:
 4. [Additional 100](editorial/PROMPT-BANK-101-200.md)
 
 Only LEAD and QUEUE concepts with resolved evidence dependencies may enter production. HOLD is blocked. All actual art and captions require fresh quality review and exact owner approval before public upload or scheduling. No private owner details or unapproved promotional imagery in this repository.
+
+## Mandatory media intake and handoff
+
+**This repository is the public approved-post library, not the private production queue.** For LifeForm, all completed promotional candidates (GIFs, short interaction clips, screenshots, artwork, draft captions) must first be stored and indexed in the [private LifeForm advertising staging area](https://github.com/Raleiyn/LifeForm/tree/main/marketing-staging/lifeform), following its `CIRRUS-WORKFLOW.md`. Development branches and raw animation review folders are not a substitute for the advertising handoff. A production run is incomplete until the actual candidate files and review receipts exist in the central queue and are verified on main.
+
+Review the complete clip at intended speed before requesting owner approval. Clearly distinguish real gameplay captures from artwork previews. After the owner approves the exact final asset and caption for public use, copy the unchanged asset into `promos/lifeform/YYYY-MM-DD/` here, include the caption and source/approval receipt in that batch's README, verify the file bytes, and report the public commit and file link. Publication on social accounts is separate. Do not upload unapproved drafts or unpublished private source to this public repository. For backlog recovery, maintain the private staging manifest and report new candidates, duplicates, rejected items and any failed transfers; do not merely report that a file exists in a development branch.
