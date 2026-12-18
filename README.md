@@ -23,3 +23,4 @@ Review the complete clip at intended speed before requesting owner approval. Cle
 
 - [December 17 LifeForm art and animation shortlist](promos/lifeform/2026-12-17-curated/README.md): owner authorized curator-selected public repository inclusion for review. Final social-post approval and scheduling remain separate. This scoped exception does not change the normal approval requirements for Cirrus.
 - [December 17 LifeForm shortlist, batch 2](promos/lifeform/2026-12-17-curated-02/README.md): six additional curated animation previews for owner review.
+- [December 17 LifeForm shortlist, batch 3](promos/lifeform/2026-12-17-curated-03/README.md): six expressive behavior previews for owner review.
