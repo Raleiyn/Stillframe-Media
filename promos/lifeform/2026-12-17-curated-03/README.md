@@ -26,9 +26,9 @@ QA: decoded every GIF; visually inspected all six frames of the tiger sequences 
 
 ## Moss: ferret yawn
 
-![Moss: ferret yawn](ade796098ae8-Moss-Ferret-Yawn.gif)
+![Moss: ferret yawn](df4b60fd8d46-Moss-Ferret-Yawn.gif)
 
-312 × 140 · 10 frames · 1.36s. Clear mouth opening and closure; modest native resolution. [Original GIF](ade796098ae8-Moss-Ferret-Yawn.gif). Git blob: `ade796098ae8042aadd56179d8bd4044d534df35`.
+513 × 218 · 10 frames · 1.36s. Rebuilt from the original registered drawings at 1:1; the mouth opening, closure and timing are unchanged. [Full-resolution GIF](df4b60fd8d46-Moss-Ferret-Yawn.gif). Git blob: `df4b60fd8d46d65538de98813033d422ae2008b4`.
 
 ## Vesper: owl preening
 
