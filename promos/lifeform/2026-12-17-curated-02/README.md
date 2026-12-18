@@ -8,9 +8,9 @@ Editorial QA: sampled six decoded frames throughout each clip, inspected consist
 
 ## Calico: relaxed roll
 
-![Calico: relaxed roll](69b720837cca-Calico-Cat-Relaxed-Roll-Normal.gif)
+![Calico: relaxed roll](3b8e34dfb9b5-Calico-Cat-Relaxed-Roll-Normal.gif)
 
-270 × 270 · 10 frames · 1.95s. Appealing whole-body pose changes; finishes seated, so use as a short action rather than a seamless idle loop. [Original GIF](69b720837cca-Calico-Cat-Relaxed-Roll-Normal.gif). Git blob: `69b720837cca03446c561bb798c5ea2f801461fb`.
+462 × 408 · 10 frames · 1.95s. All eight roll drawings are exported from the original atlas; the two existing stand/sit frames are scaled to match. This plays once and ends seated. [Full-resolution GIF](3b8e34dfb9b5-Calico-Cat-Relaxed-Roll-Normal.gif). Git blob: `3b8e34dfb9b5b4e050e2e131cfa80bef150b95e8`.
 
 ## Fig: tortoise peek
 

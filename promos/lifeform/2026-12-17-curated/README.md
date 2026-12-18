@@ -42,6 +42,6 @@ Animation preview. 560 × 350 · 1.92s. [Original GIF](ac7014ffec09-Pip-Guinea-P
 
 ## Saffron: waking stretch
 
-![Saffron: waking stretch](c3f50d040844-Saffron-Fennec-Waking-Stretch.gif)
+![Saffron: waking stretch](73ef18d335a9-Saffron-Fennec-Waking-Stretch.gif)
 
-Animation preview; small native canvas. 173 × 173 · 1.20s. [Original GIF](c3f50d040844-Saffron-Fennec-Waking-Stretch.gif). Git blob: `c3f50d0408449ae998cc31adc5833321cb666f62`.
+Animation preview rebuilt from the original registered drawings at 1:1. 516 × 358 · 10 frames · 1.20s. [Full-resolution GIF](73ef18d335a9-Saffron-Fennec-Waking-Stretch.gif). Git blob: `73ef18d335a940a6626dcba24f937bf2b4b80f19`.
